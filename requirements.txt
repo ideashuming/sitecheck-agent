@@ -1,0 +1,7 @@
+# SiteCheck agent runtime (Fetch.ai / ASI:One)
+uagents>=0.25.5
+# Nebius Token Factory + ASI:One inference (OpenAI-compatible)
+openai>=1.30
+# Luxor sandbox execution (Power-Up) - host side only
+luxor-ai
+# sitecheck.py itself is stdlib-only and needs nothing above.

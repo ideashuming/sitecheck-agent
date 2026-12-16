@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+reports/*.json
+reports/*.html
+!reports/.gitkeep
+.venv/
+.venv-luxor/
+logs/
