@@ -1,6 +1,6 @@
 # SiteCheck — Instant SEO + AI-Visibility Checkup Agent
 
-**Merry Shipmas 2026 entry** · Main track: **Fetch.ai** · Power-Ups: **Luxor Agent Cloud**, **Nebius**
+**Merry Shipmas 2026 entry** · Main track: **Fetch.ai** · Power-Up: **Luxor Agent Cloud**
 
 > Paste your website URL and get an instant SEO + AI-visibility checkup with clear fix-it steps. Built for small businesses that want more inquiries from search and AI answers.
 
