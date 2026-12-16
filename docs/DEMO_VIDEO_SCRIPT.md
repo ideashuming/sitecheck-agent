@@ -1,6 +1,6 @@
 # SiteCheck — 2-Minute Demo Video Script
 
-Total runtime target: **1:55–2:05**. Record screen at 1080p, voice-over in English (AI narration is fine). Every claim on screen must be real: live ASI:One chat, live Luxor sandbox, live Nebius call.
+Total runtime target: **1:55–2:05**. Record screen at 1080p, voice-over in English (AI narration is fine). Every claim on screen must be real: live ASI:One chat, live Luxor sandbox, honest plan-source labeling.
 
 ## Shot list + narration
 
@@ -20,9 +20,9 @@ Total runtime target: **1:55–2:05**. Record screen at 1080p, voice-over in Eng
 - **Screen:** Luxor dashboard / terminal: sandbox session created, `luxor_run.py` executing, report.json produced, preview URL opened showing the same report. Zoom on the session id in the agent's reply.
 - **Narration:** "Behind the scenes, every checkup runs inside a disposable Luxor sandbox — isolated, reproducible, and recorded. The session ID travels with the report, so execution is verifiable, not just claimed."
 
-### 1:30–1:50 — Nebius inference (Power-Up evidence)
-- **Screen:** Split view: terminal showing the Nebius Token Factory request (model name visible, key masked), then the model's response streaming into the fix-it plan. Highlight the "Plan source: Nebius Token Factory" label in the chat reply.
-- **Narration:** "The fix-it plan is written by a Nebius model, reading the raw checkup results and translating them for a business owner — no jargon. Every reply labels its source, so real inference is always distinguishable from the fallback."
+### 1:30–1:50 — Plan source labeling
+- **Screen:** The fix-it plan in owner language, with the "Plan source" label highlighted on the reply: ASI:One inference when available, otherwise a clearly labeled rule-based fallback.
+- **Narration:** "The fix-it plan is written in plain language for a business owner, and every reply labels its plan source. When model inference is available it is named; otherwise the plan falls back to transparent rules, labeled as a fallback, never disguised as real inference."
 
 ### 1:50–2:00 — Honesty + close
 - **Screen:** Send a broken URL (`https://this-site-does-not-exist-12345.com`). Agent replies it could not reach the site and refuses to invent a score. Cut to the SiteCheck agent page.
@@ -32,7 +32,7 @@ Total runtime target: **1:55–2:05**. Record screen at 1080p, voice-over in Eng
 
 - [ ] ASI:One agent live and responding (test 10 min before recording)
 - [ ] LUXOR_API_KEY set — confirm the reply shows a Luxor session id
-- [ ] NEBIUS_API_KEY set — confirm the reply label reads "Nebius Token Factory"
+- [ ] Plan source label visible on the reply (ASI:One or rule-based fallback, honestly labeled)
 - [ ] API keys masked on screen (env vars shown as `***`)
 - [ ] Test site chosen: one real small-business site with a few genuine issues (not a perfect site)
 - [ ] Browser zoom 110–125% so scores are readable
