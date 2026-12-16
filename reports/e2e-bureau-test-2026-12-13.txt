@@ -1,0 +1,16 @@
+USER -> SiteCheck: Check http://127.0.0.1:8901/
+
+SiteCheck -> USER:
+Your site scores 76/100 overall (SEO 83, AI visibility 69).
+Fix these first - they have the biggest impact on inquiries:
+1. HTTPS: Serve the site over HTTPS with a valid certificate.
+2. Image alt text >= 80%: Give every meaningful image descriptive alt text.
+3. Crawlable body text (>=300 words/chars): Put key facts in real text, not only inside images, so search and AI can read them.
+Work through the list top-down and re-run SiteCheck to watch the score climb.
+
+Scores - Overall 76/100, SEO 83, AI visibility 69.
+Full 19-check report: (report 20261213-073639-bcb2f821 - served by this agent at /report/20261213-073639-bcb2f821)
+Plan source: rule-based fallback (no LLM API key configured). Checkup executed locally (LUXOR_API_KEY not set).
+Want these fixes done for you? Get a free complete proposal: https://www.yibaixun.com/
+
+RESULT: PASS

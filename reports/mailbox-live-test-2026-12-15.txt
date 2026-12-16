@@ -1,0 +1,7 @@
+Mailbox live test 2026-12-15 19:07 CST
+- Signed ChatMessage envelope submitted to Agentverse mailbox (POST /v2/agents/mailbox/submit -> 200)
+- SiteCheck polled its mailbox, ran checkup on https://www.yibaixun.com
+- Result: reachable True, overall 91, SEO 96, AI visibility 86 (17/19 checks ok)
+- Report: reports/mailbox-live-test-2026-12-15.json/.html
+- Reply routing to the throwaway tester identity failed (tester has no mailbox/endpoint); ASI:One users reply-route via their own mailbox.
+- Fixes applied during test: SSRF guard now allows fake-IP DNS range 198.18.0.0/15; fetch retries once on transient TLS timeout.

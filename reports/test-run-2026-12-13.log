@@ -1,0 +1,13 @@
+test_agent_handle_text (test_sitecheck.SiteCheckE2E.test_agent_handle_text) ... ok
+test_good_basics_pass (test_sitecheck.SiteCheckE2E.test_good_basics_pass) ... ok
+test_html_report_has_cta_and_escapes (test_sitecheck.SiteCheckE2E.test_html_report_has_cta_and_escapes) ... ok
+test_nineteen_checks (test_sitecheck.SiteCheckE2E.test_nineteen_checks) ... ok
+test_planted_defects_detected (test_sitecheck.SiteCheckE2E.test_planted_defects_detected) ... ok
+test_reachable_and_scores (test_sitecheck.SiteCheckE2E.test_reachable_and_scores) ... ok
+test_rule_based_plan_labelled (test_sitecheck.SiteCheckE2E.test_rule_based_plan_labelled) ... ok
+test_unreachable_no_fake_score (test_sitecheck.SiteCheckE2E.test_unreachable_no_fake_score) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.754s
+
+OK

@@ -1,0 +1,7 @@
+2026-12-13 Luxor sandbox verification log
+- Scaffolded custom.luxor connector doc + helper luxor_sitecheck.py (ConnectRPC JSON, Bearer surrogate).
+- gRPC SDK path unusable: egress proxy TLS handshake rejected by gRPC (CERTIFICATE_VERIFY_FAILED).
+- ConnectRPC WhoAmI with credential attached, host api.luxor.ai registered, egress approved: HTTP 401 {"code":"unauthenticated","message":"sandbox: unauthorized"}.
+- Control tests: no-auth 401, garbage lx_ key 401, surrogate 401. Stored key value is the suspect (possible paste mix-up between Luxor lx_ key and Agentverse JWT, or stray characters).
+- Reconnect issued via credentials.request_api_access reconnect=true. After user re-enters the Luxor lx_ key, rerun: python3 ~/workspace/custom-connectors/custom.luxor/bin/luxor_sitecheck.py verify
+- Then run: python3 ~/workspace/custom-connectors/custom.luxor/bin/luxor_sitecheck.py run https://www.yibaixun.com/ ~/workspace/goals/merry-shipmas/sitecheck-agent ~/workspace/goals/merry-shipmas/sitecheck-agent/reports/yibaixun-2026-12-13
