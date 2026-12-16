@@ -1,0 +1,18 @@
+[Unit]
+Description=SiteCheck agent (Merry Shipmas)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/goals/merry-shipmas/sitecheck-agent
+Environment=no_proxy=127.0.0.1,localhost
+Environment=NO_PROXY=127.0.0.1,localhost
+ExecStart=/home/hatch/workspace/goals/merry-shipmas/sitecheck-agent/.venv/bin/python agent.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/home/hatch/workspace/goals/merry-shipmas/sitecheck-agent/logs/agent.log
+StandardError=append:/home/hatch/workspace/goals/merry-shipmas/sitecheck-agent/logs/agent.log
+
+[Install]
+WantedBy=multi-user.target
