@@ -1,0 +1,227 @@
+{
+  "url": "https://www.yibaixun.com",
+  "final_url": "https://www.yibaixun.com",
+  "checked_at": "2026-12-16 00:55:57 UTC",
+  "input_mode": "snapshot",
+  "snapshot_source": "Host fetched the page and site resources, then passed the snapshot into the Luxor sandbox for analysis (sandbox network cannot reach ordinary websites).",
+  "reachable": true,
+  "scores": {
+    "overall": 88,
+    "seo": 89,
+    "ai_visibility": 86
+  },
+  "checks_checked": 19,
+  "checks_total": 19,
+  "score_basis": "Snapshot mode (full bundle): all 19 checks ran on host-fetched content; reachability and speed are host-observed.",
+  "checks": [
+    {
+      "name": "Site reachable",
+      "ok": true,
+      "detail": "HTTP 200 in 1691 ms (host-observed; sandbox analysed the fetched snapshot)",
+      "fix": "Fix server errors / redirects so the homepage returns 200.",
+      "points": 10,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "HTTPS",
+      "ok": true,
+      "detail": "Scheme: https (from the target URL; certificate not verified in snapshot mode)",
+      "fix": "Serve the site over HTTPS with a valid certificate.",
+      "points": 5,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Fast first response (<1500 ms)",
+      "ok": false,
+      "detail": "1691 ms (host-observed)",
+      "fix": "Enable caching/CDN and compress images to cut load time.",
+      "points": 5,
+      "category": "seo",
+      "checked": true,
+      "status": "fail"
+    },
+    {
+      "name": "Title tag present & sized (10-60 chars)",
+      "ok": true,
+      "detail": "\"深圳网站建设_网站设计_网页制作建站开发 - 易百讯做网站公司\" (31 chars)",
+      "fix": "Write a 10-60 char title: core keyword + brand.",
+      "points": 8,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Meta description (50-160 chars)",
+      "ok": true,
+      "detail": "112 chars",
+      "fix": "Add a 50-160 char meta description with your core keyword and a reason to click.",
+      "points": 8,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Exactly one H1",
+      "ok": true,
+      "detail": "1 H1 tag(s)",
+      "fix": "Keep one H1 that states the page topic; demote others to H2.",
+      "points": 6,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Canonical URL",
+      "ok": true,
+      "detail": "https://www.yibaixun.com/",
+      "fix": "Add <link rel=\"canonical\"> pointing to the preferred URL.",
+      "points": 4,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Mobile viewport",
+      "ok": true,
+      "detail": "width=device-width,initial-scale=1,maximum-scale=1,minimum-s",
+      "fix": "Add a viewport meta tag so mobile search renders correctly.",
+      "points": 4,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Open Graph tags",
+      "ok": true,
+      "detail": "og:title=yes, og:description=yes",
+      "fix": "Add og:title / og:description / og:image for shareable previews.",
+      "points": 4,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Image alt text >= 80%",
+      "ok": true,
+      "detail": "98/98 images have alt text",
+      "fix": "Give every meaningful image descriptive alt text.",
+      "points": 4,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Crawlable body text (>=300 words/chars)",
+      "ok": true,
+      "detail": "~1412 words/chars of visible text",
+      "fix": "Put key facts in real text, not only inside images, so search and AI can read them.",
+      "points": 6,
+      "category": "ai",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "robots.txt allows AI crawlers",
+      "ok": true,
+      "detail": "AI bots not blocked (from host-fetched snapshot)",
+      "fix": "Allow GPTBot, ClaudeBot, Bytespider, PerplexityBot in robots.txt so AI answers can cite you.",
+      "points": 8,
+      "category": "ai",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "robots.txt declares sitemap",
+      "ok": true,
+      "detail": "Sitemap line present (from host-fetched snapshot)",
+      "fix": "Add 'Sitemap: https://your-site/sitemap.xml' to robots.txt.",
+      "points": 3,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "sitemap.xml present",
+      "ok": true,
+      "detail": "HTTP 200 (from host-fetched snapshot)",
+      "fix": "Publish /sitemap.xml listing your key pages.",
+      "points": 6,
+      "category": "seo",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "sitemap has <lastmod>",
+      "ok": false,
+      "detail": "no lastmod dates (from host-fetched snapshot)",
+      "fix": "Add <lastmod> dates so search engines see content freshness.",
+      "points": 3,
+      "category": "seo",
+      "checked": true,
+      "status": "fail"
+    },
+    {
+      "name": "llms.txt for AI assistants",
+      "ok": true,
+      "detail": "HTTP 200 (from host-fetched snapshot)",
+      "fix": "Publish /llms.txt summarising who you are and your key pages for AI tools.",
+      "points": 5,
+      "category": "ai",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "Structured data (JSON-LD)",
+      "ok": true,
+      "detail": "LocalBusiness, Organization, WebPage, WebSite",
+      "fix": "Add Organization/LocalBusiness JSON-LD with name, founding date, address, contact.",
+      "points": 7,
+      "category": "ai",
+      "checked": true,
+      "status": "pass"
+    },
+    {
+      "name": "FAQ schema for AI answers",
+      "ok": false,
+      "detail": "no FAQPage schema",
+      "fix": "Mark up Q&A content with FAQPage schema - AI answers love citing it.",
+      "points": 5,
+      "category": "ai",
+      "checked": true,
+      "status": "fail"
+    },
+    {
+      "name": "Organization / LocalBusiness entity",
+      "ok": true,
+      "detail": "LocalBusiness, Organization, WebPage, WebSite",
+      "fix": "One consistent entity block (legal name, address, phone) helps AI identify your business.",
+      "points": 5,
+      "category": "ai",
+      "checked": true,
+      "status": "pass"
+    }
+  ],
+  "top_fixes": [
+    {
+      "name": "Fast first response (<1500 ms)",
+      "fix": "Enable caching/CDN and compress images to cut load time."
+    },
+    {
+      "name": "sitemap has <lastmod>",
+      "fix": "Add <lastmod> dates so search engines see content freshness."
+    },
+    {
+      "name": "FAQ schema for AI answers",
+      "fix": "Mark up Q&A content with FAQPage schema - AI answers love citing it."
+    }
+  ],
+  "ai_plan": "Your site scores 88/100 overall (SEO 89, AI visibility 86).\nNote: snapshot mode - scores cover 19 of 19 checks; network checks not included in the snapshot were not scored.\nFix these first - they have the biggest impact on inquiries:\n1. Fast first response (<1500 ms): Enable caching/CDN and compress images to cut load time.\n2. sitemap has <lastmod>: Add <lastmod> dates so search engines see content freshness.\n3. FAQ schema for AI answers: Mark up Q&A content with FAQPage schema - AI answers love citing it.\nWork through the list top-down and re-run SiteCheck to watch the score climb.",
+  "ai_plan_source": "rule-based fallback (no LLM API key configured)",
+  "execution": "Luxor sandbox (snapshot input mode: host fetched the site; sandbox analysed the snapshot)",
+  "luxor_session": "01a27c59-2d0b-7569-8889-c4adda42a134",
+  "luxor_preview_url": "https://sitecheck-snapshot-report--fn3ss2.us.sb.luxor.sh"
+}
