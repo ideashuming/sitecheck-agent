@@ -33,6 +33,7 @@ Paste your website URL and get an instant SEO + AI-visibility checkup with clear
 - Almanac API registration succeeded: the Almanac lists the agent as `active`, type `mailbox`, endpoint `https://agentverse.ai/v2/agents/mailbox/submit`, chat protocol digest published.
 - Mailbox connect completed 2026-12-15 (`deploy_agentverse.py`: identity challenge → signed proof → registration, all HTTP 200). Agent listed on Agentverse as mailbox agent "SiteCheck"; service restarted and polling its mailbox.
 - End-to-end test passed locally over the real chat protocol (Bureau test, `reports/e2e-bureau-test-2026-12-13.txt`): a tester agent sent a URL and received scores (76/100), the fix-it plan, and the report reference. Live mailbox test 2026-12-15: a signed chat envelope submitted through the Agentverse mailbox triggered a full checkup of https://www.yibaixun.com (overall 91, SEO 96, AI visibility 86; `reports/mailbox-live-test-2026-12-15.txt`).
+- Pre-submission live test 2026-12-18: a throwaway mailbox tester sent "Check my website: https://example.com" through the Agentverse mailbox; SiteCheck acknowledged and replied through the mailbox with a generated report (`reports/mailbox-live-test-2026-12-18.txt`). The current host's direct egress timed out on TLS to example.com, so the reply was the designed honest "could not reach" message with no invented score; the same engine reaches example.com (overall 26) and yibaixun.com (overall 76) when egress works, confirming the limitation is host egress, not the checkup engine.
 
 ## What it does
 
