@@ -7,3 +7,5 @@ reports/*.html
 .venv/
 .venv-luxor/
 logs/
+!reports/luxor-snapshot-2026-12-16.html
+!reports/luxor-snapshot-2026-12-16.json
