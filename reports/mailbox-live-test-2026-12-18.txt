@@ -1,0 +1,7 @@
+Mailbox live test 2026-12-18 (pre-submission check, ~09:38-09:41 CST)
+- Throwaway tester agent (mailbox, registered on Agentverse) sent "Check my website: https://example.com" to SiteCheck through the Agentverse mailbox.
+- SiteCheck acknowledged the message (ChatAcknowledgement received by tester) and replied through the mailbox; full round-trip completed in ~2 minutes.
+- Reply text: "SiteCheck could not reach https://example.com (see the 'Site reachable' check). No score is invented for an unreachable site - please verify the URL and try again. Checkup executed locally (LUXOR_API_KEY not set)."
+- Report generated: reports/20261218-014114-69d1a1ac.json (reachable: false; fetch failed with TLS handshake timeout after 30086 ms from the current host's direct egress).
+- Root cause verified the same morning: the checkup engine reaches example.com correctly when egress works (reachable, overall 26 via the workspace proxy path; yibaixun.com reachable directly, overall 76). The current VM's direct egress times out on TLS to some hosts (example.com), while other hosts (www.yibaixun.com) succeed. The agent handled the failure honestly (explicit unreachable reply, no invented score), exactly as designed.
+- Service state during test: sitecheck-agent.service active/enabled, local endpoint responding, Almanac registration active (type mailbox), 25/25 unit tests passing.
