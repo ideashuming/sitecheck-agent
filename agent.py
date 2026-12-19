@@ -42,9 +42,15 @@ REPORTS_DIR = Path(__file__).parent / "reports"
 REPORTS_DIR.mkdir(exist_ok=True)
 
 GREETING = (
-    "Hi, I'm SiteCheck. Paste your website URL (e.g. https://example.com) and I'll run an "
-    "instant SEO + AI-visibility checkup: 19 checks, a score out of 100, and a plain-language "
-    "fix-it plan to win more inquiries from search and AI answers."
+    "Hi, I'm SiteCheck. I check how easily customers can find your website on search engines "
+    "and in AI answers, then tell you the 3 fixes that matter most.\n\n"
+    "Just send me your website address, for example:\n"
+    "Check my website: https://example.com\n\n"
+    "You'll get: 19 checks, two scores out of 100, a plain-language fix-it plan, "
+    "and a full report you can share.\n\n"
+    "Want to see the output first? Sample 19-check report: "
+    "https://github.com/ideashuming/sitecheck-agent/blob/main/reports/luxor-snapshot-2026-12-16.html\n"
+    "60-second demo: https://www.youtube.com/watch?v=djlZHnO7vfg"
 )
 
 
@@ -99,9 +105,13 @@ def handle_text(text: str) -> str:
     report_id = save_report(report)
     if not report["reachable"]:
         return (summarize(report) + "\n\n" + sandbox_note)
+    overall = report['scores']['overall']
+    meaning = ("solid - small fixes will polish it" if overall >= 70 else
+               "needs work - a few key fixes will lift it" if overall >= 40 else
+               "urgent - customers likely struggle to find this site")
     return (
         f"{plan}\n\n"
-        f"Scores - Overall {report['scores']['overall']}/100, "
+        f"Scores - Overall {overall}/100 ({meaning}), "
         f"SEO {report['scores']['seo']}, AI visibility {report['scores']['ai_visibility']}.\n"
         f"Full 19-check report: {report_link(report_id)}\n"
         f"Plan source: {source}. {sandbox_note}\n"
