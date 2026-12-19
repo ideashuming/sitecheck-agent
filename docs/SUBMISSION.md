@@ -74,3 +74,12 @@ SiteCheck is built by Shuming Zhang, who has run a Shenzhen website-construction
 ## Existing code declaration
 
 The checkup engine prototype (19 checks + report renderer) was built on 2026-12-13 during the hackathon build window. All code in the repository was written for this event.
+
+## 2/2/1 feedback loop (2026-12-19)
+
+Feedback received from two fellow builders (@li-ning, @3756387841). Both pointed at the same gap: testers could not preview SiteCheck's output without an ASI:One login, and asked for a no-login sample report / demo link.
+
+Change shipped in response (agent v1.1, 25/25 tests pass):
+- Greeting now includes a copyable example prompt plus direct links to a sample 19-check report and the 60-second demo video, so anyone can preview the output before chatting.
+- Score line now carries a plain-language meaning (e.g. "76/100 (solid - small fixes will polish it)").
+- Public demo link fixed to the Agentverse details URL that opens for logged-out visitors.
