@@ -49,7 +49,7 @@ GREETING = (
     "You'll get: 19 checks, two scores out of 100, a plain-language fix-it plan, "
     "and a full report you can share.\n\n"
     "Want to see the output first? Sample 19-check report: "
-    "https://github.com/ideashuming/sitecheck-agent/blob/main/reports/luxor-snapshot-2026-12-16.html\n"
+    "https://github.com/ideashuming/sitecheck-agent/blob/main/reports/sample-report.md\n"
     "60-second demo: https://www.youtube.com/watch?v=djlZHnO7vfg"
 )
 
@@ -88,7 +88,7 @@ def run_checkup_with_luxor(url: str):
             report, session = run_in_sandbox(url)
             return report, f"Checkup executed in Luxor sandbox session {session}."
         except Exception as e:  # noqa: BLE001
-            return run_checkup(url), f"Luxor sandbox unavailable ({type(e).__name__}); ran locally."
+            eturn run_checkup(url), f"Luxor sandbox unavailable ({type(e).__name__}); ran locally."
     return run_checkup(url), "Checkup executed locally (LUXOR_API_KEY not set)."
 
 
