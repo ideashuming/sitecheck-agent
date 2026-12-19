@@ -18,8 +18,8 @@ Paste your website URL and get an instant SEO + AI-visibility checkup with clear
 ## Links
 
 - Agent address: `agent1q0kngfmr670gwsc7n4l8qgl0kg295dknxv7dsg897lpls388nzufxmzc2qv`
-- ASI:One agent: discoverable via Agentverse mailbox (registered 2026-12-15, identity challenge → signed proof → registration HTTP 200); agent page: https://agentverse.ai/agents/agent1q0kngfmr670gwsc7n4l8qgl0kg295dknxv7dsg897lpls388nzufxmzc2qv
-- Agentverse agent: https://agentverse.ai/agents/agent1q0kngfmr670gwsc7n4l8qgl0kg295dknxv7dsg897lpls388nzufxmzc2qv
+- ASI:One agent: discoverable via Agentverse mailbox (registered 2026-12-15, identity challenge → signed proof → registration HTTP 200); agent page: https://agentverse.ai/agents/details/agent1q0kngfmr670gwsc7n4l8qgl0kg295dknxv7dsg897lpls388nzufxmzc2qv/profile
+- Agentverse agent: https://agentverse.ai/agents/details/agent1q0kngfmr670gwsc7n4l8qgl0kg295dknxv7dsg897lpls388nzufxmzc2qv/profile
 - Public repository: https://github.com/ideashuming/sitecheck-agent
 - Demo video (2 min): https://www.youtube.com/watch?v=p3FW6lmm4-w
 - Sample evidence: live mailbox test transcript https://github.com/ideashuming/sitecheck-agent/blob/main/reports/mailbox-live-test-2026-12-15.txt (yibaixun.com, overall 91); full sample report from the Luxor snapshot run, archived in this repository: https://github.com/ideashuming/sitecheck-agent/blob/main/reports/luxor-snapshot-2026-12-16.html (machine-readable copy: https://github.com/ideashuming/sitecheck-agent/blob/main/reports/luxor-snapshot-2026-12-16.json; run notes: https://github.com/ideashuming/sitecheck-agent/blob/main/reports/luxor-snapshot-2026-12-16-evidence.md)
