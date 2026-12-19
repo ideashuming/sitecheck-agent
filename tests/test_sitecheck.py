@@ -88,7 +88,7 @@ class SiteCheckE2E(unittest.TestCase):
         self.assertIn("/100", reply)
         self.assertIn("yibaixun.com", reply)
         greeting = agent.handle_text("hello there")
-        self.assertIn("Paste your website URL", greeting)
+        self.assertIn("Check my website", greeting)
 
     def test_unreachable_no_fake_score(self):
         rep = run_checkup("http://127.0.0.1:9/")
