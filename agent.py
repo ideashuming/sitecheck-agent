@@ -88,7 +88,7 @@ def run_checkup_with_luxor(url: str):
             report, session = run_in_sandbox(url)
             return report, f"Checkup executed in Luxor sandbox session {session}."
         except Exception as e:  # noqa: BLE001
-            eturn run_checkup(url), f"Luxor sandbox unavailable ({type(e).__name__}); ran locally."
+            return run_checkup(url), f"Luxor sandbox unavailable ({type(e).__name__}); ran locally."
     return run_checkup(url), "Checkup executed locally (LUXOR_API_KEY not set)."
 
 
